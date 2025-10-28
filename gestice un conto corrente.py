@@ -1,0 +1,1 @@
+#gestice un conto corrente
