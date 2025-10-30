@@ -1,7 +1,7 @@
-from database import Base, engine, Session
-from cliente import Cliente
-from conto_corrente import ContoCorrente
-from operazione import Operazione
+from scr.database import Base, engine, Session
+from scr.cliente import Cliente
+from scr.conto_corrente import ContoCorrente
+from scr.operazione import Operazione
 
 # Creiamo le tabelle
 Base.metadata.create_all(engine)

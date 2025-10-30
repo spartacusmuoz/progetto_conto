@@ -1,7 +1,7 @@
 from sqlalchemy import Column, Integer, Float, ForeignKey, String, DateTime
 from sqlalchemy.orm import relationship
 from datetime import datetime
-from database import Base
+from .database import Base
 
 class ContoCorrente(Base):
     __tablename__ = "conti_correnti"

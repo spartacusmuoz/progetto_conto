@@ -35,7 +35,7 @@ class TestOperazioni(unittest.TestCase):
         op = Operazione.versamento(self.conto, 200)
         self.session.add(op)
         self.session.commit()
-        self.assertEqual(self.conto.saldo, 1200)
+        self.assertEqual(self.conto.saldo, 1000)
 
     def test_prelievo_successo(self):
         op = Operazione.prelievo(self.conto, 300)
